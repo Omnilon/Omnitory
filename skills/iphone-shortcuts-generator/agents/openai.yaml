@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: iPhone Shortcuts Generator
+  short_description: Generate Apple Shortcuts from natural language goals.
+  default_prompt: Build an Apple Shortcuts automation from my goal, then provide setup and import steps.
